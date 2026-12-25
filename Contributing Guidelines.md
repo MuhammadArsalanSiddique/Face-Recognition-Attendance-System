@@ -6,10 +6,10 @@ The following is a set of guidelines for contributing to Face Recognition Attend
 
 ## Intro
 
-This project is build on top of Python 3. It is my junior design project on my university course.
+This project is built on top of Python 3. It is my junior design project for my university course.
 
 ## Community
- * If you have any questions regarding zulip-electron, open an issue.
+ * If you have any questions regarding Face Recognition Attendance System, open an issue.
 
 ## Issue
 Ensure the bug was not already reported by searching on GitHub under [issues](https://github.com/kmhmubin/Face-Recognition-Attendance-System/issues). If you're unable to find an open issue addressing the bug, open a [new issue](https://github.com/kmhmubin/Face-Recognition-Attendance-System/issues/new).
@@ -27,7 +27,7 @@ For example:
 ## Pull Requests
 Pull Requests are always welcome.
 
-1. When you edit the code, please run npm run test to check the formatting of your code before you git commit.
+1. When you edit the code, please check the formatting of your code before you commit.
 2. Ensure the PR description clearly describes the problem and solution. It should include:
 * The operating system on which you tested.
 * The FRAS version on which you tested.
